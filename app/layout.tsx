@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     "Laravel Developer",
     "Vue.js",
     "React",
+    "Next.js",
     "PostgreSQL Optimization",
     "Problem Solving",
     "System Architecture",
