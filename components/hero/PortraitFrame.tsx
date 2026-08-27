@@ -28,21 +28,21 @@ export default function PortraitFrame() {
         </div>
 
         {/* Image Container with Corner Brackets */}
-        <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-zinc-900 border border-white/[0.08] group">
+        <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-slate-900 border border-white/[0.14] group shadow-2xl">
           <Image
             src={PORTFOLIO_DATA.personal.avatar}
             alt={PORTFOLIO_DATA.personal.name}
             fill
             priority
             sizes="(max-width: 768px) 100vw, 360px"
-            className="object-cover object-center filter grayscale contrast-[1.08] group-hover:grayscale-0 transition-all duration-700 scale-100 group-hover:scale-105"
+            className="object-cover object-top filter contrast-[1.02] brightness-[1.02] transition-all duration-700 scale-100 group-hover:scale-105"
           />
 
           {/* Subtle Grid Overlay */}
-          <div className="absolute inset-0 bg-circuit-grid opacity-30 pointer-events-none" />
+          <div className="absolute inset-0 bg-circuit-grid opacity-15 pointer-events-none" />
 
           {/* Vignette */}
-          <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-zinc-950/30 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-slate-950/20 pointer-events-none" />
 
           {/* HUD Corner Accents */}
           <div className="absolute top-2 left-2 w-3 h-3 border-t-2 border-l-2 border-cyan-400 pointer-events-none" />

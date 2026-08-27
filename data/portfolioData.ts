@@ -80,7 +80,7 @@ export const PORTFOLIO_DATA = {
     phone: "+880 1766 175701",
     github: "https://github.com/Sakib-Radh",
     linkedin: "https://www.linkedin.com/in/sadmansakibradh",
-    avatar: "/images/sakib-radh.jpg",
+    avatar: "/images/sakib-radh.png",
     cvUrl: "/Sadman_Sakib_Radh_Full_Stack_CV.pdf",
     availability: "Available for Senior / Full-Stack Opportunities",
     education: {
