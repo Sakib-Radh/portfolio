@@ -51,7 +51,7 @@ export default function PortraitFrame() {
           <div className="absolute bottom-2 right-2 w-3 h-3 border-b-2 border-r-2 border-blue-400 pointer-events-none" />
 
           {/* Floating Pill on Image */}
-          <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between px-3 py-1.5 rounded-lg bg-black/75 backdrop-blur-md border border-white/[0.1] text-[11px] font-mono text-zinc-300">
+          <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-950/90 backdrop-blur-md border border-white/[0.18] text-xs font-mono text-zinc-200">
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
               <span>TRANSACTION IDEMPOTENCY: ENFORCED</span>
@@ -60,27 +60,27 @@ export default function PortraitFrame() {
         </div>
 
         {/* Bottom Telemetry Metrics Strip */}
-        <div className="grid grid-cols-3 gap-2 mt-3 pt-2 border-t border-white/[0.08] text-center font-mono">
-          <div className="p-1.5 rounded-lg bg-white/[0.02] border border-white/[0.04]">
-            <div className="text-[10px] text-zinc-400 flex items-center justify-center gap-1">
-              <Database className="w-2.5 h-2.5 text-blue-400" />
+        <div className="grid grid-cols-3 gap-2 mt-3 pt-2 border-t border-white/[0.1] text-center font-mono">
+          <div className="p-2 rounded-lg bg-slate-900/90 border border-white/[0.08]">
+            <div className="text-[11px] text-zinc-300 flex items-center justify-center gap-1">
+              <Database className="w-3 h-3 text-blue-400" />
               <span>LATENCY</span>
             </div>
-            <div className="text-xs font-bold text-cyan-400 mt-0.5">1.1s (44×)</div>
+            <div className="text-xs sm:text-sm font-bold text-cyan-300 mt-0.5">1.1s (44×)</div>
           </div>
-          <div className="p-1.5 rounded-lg bg-white/[0.02] border border-white/[0.04]">
-            <div className="text-[10px] text-zinc-400 flex items-center justify-center gap-1">
-              <Cpu className="w-2.5 h-2.5 text-emerald-400" />
+          <div className="p-2 rounded-lg bg-slate-900/90 border border-white/[0.08]">
+            <div className="text-[11px] text-zinc-300 flex items-center justify-center gap-1">
+              <Cpu className="w-3 h-3 text-emerald-400" />
               <span>MODULES</span>
             </div>
-            <div className="text-xs font-bold text-emerald-400 mt-0.5">12+ ERP</div>
+            <div className="text-xs sm:text-sm font-bold text-emerald-300 mt-0.5">12+ ERP</div>
           </div>
-          <div className="p-1.5 rounded-lg bg-white/[0.02] border border-white/[0.04]">
-            <div className="text-[10px] text-zinc-400 flex items-center justify-center gap-1">
-              <Server className="w-2.5 h-2.5 text-blue-400" />
+          <div className="p-2 rounded-lg bg-slate-900/90 border border-white/[0.08]">
+            <div className="text-[11px] text-zinc-300 flex items-center justify-center gap-1">
+              <Server className="w-3 h-3 text-blue-400" />
               <span>CLIENTS</span>
             </div>
-            <div className="text-xs font-bold text-blue-400 mt-0.5">70+ Live</div>
+            <div className="text-xs sm:text-sm font-bold text-blue-300 mt-0.5">70+ Live</div>
           </div>
         </div>
       </div>

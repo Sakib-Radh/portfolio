@@ -37,7 +37,7 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-[#05060a]/85 backdrop-blur-xl border-b border-white/[0.08] shadow-2xl shadow-black/50 py-3"
+          ? "bg-[#080c16]/90 backdrop-blur-xl border-b border-white/[0.12] shadow-2xl shadow-black/50 py-3"
           : "bg-transparent py-5"
       }`}
     >
@@ -48,36 +48,36 @@ export default function Navbar() {
             href="#hero"
             className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-lg p-1"
           >
-            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-600/30 via-cyan-500/20 to-emerald-500/10 border border-blue-500/30 flex items-center justify-center font-mono text-sm font-bold text-white group-hover:border-blue-400/70 transition-all">
+            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-600/30 via-cyan-500/20 to-emerald-500/10 border border-blue-500/40 flex items-center justify-center font-mono text-sm font-bold text-white group-hover:border-blue-400 transition-all shadow-sm">
               <span className="text-blue-400 group-hover:text-cyan-300 transition-colors">SR</span>
             </div>
             <div className="flex flex-col">
               <div className="flex items-center gap-2">
-                <span className="font-mono text-sm font-semibold tracking-wider text-white">
+                <span className="font-mono text-sm font-bold tracking-wider text-white">
                   SAKIB RADH
                 </span>
-                <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                   v2.5
                 </span>
               </div>
-              <span className="text-[11px] font-mono text-zinc-400 tracking-tight">
+              <span className="text-xs font-mono text-zinc-300 tracking-tight font-medium">
                 FULL-STACK & ERP ARCHITECT
               </span>
             </div>
           </Link>
 
           {/* Desktop Nav Items */}
-          <nav className="hidden lg:flex items-center gap-1 bg-zinc-950/60 p-1.5 rounded-full border border-white/[0.06] backdrop-blur-md">
+          <nav className="hidden lg:flex items-center gap-1 bg-slate-900/80 p-1.5 rounded-full border border-white/[0.12] backdrop-blur-md shadow-md">
             {NAV_ITEMS.map((item) => {
               const isActive = activeSection === item.href.replace("#", "");
               return (
                 <Link
                   key={item.name}
                   href={item.href}
-                  className={`relative px-3 py-1.5 rounded-full text-xs font-medium transition-all ${
+                  className={`relative px-3.5 py-1.5 rounded-full text-xs font-medium transition-all ${
                     isActive
-                      ? "text-white bg-white/[0.1] shadow-sm"
-                      : "text-zinc-400 hover:text-zinc-200 hover:bg-white/[0.04]"
+                      ? "text-white bg-white/[0.15] shadow-sm font-semibold"
+                      : "text-zinc-300 hover:text-white hover:bg-white/[0.08]"
                   }`}
                 >
                   <span className="flex items-center gap-1.5">

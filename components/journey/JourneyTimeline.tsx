@@ -35,10 +35,10 @@ export default function JourneyTimeline() {
               <button
                 key={exp.company}
                 onClick={() => setSelectedExp(idx)}
-                className={`text-left p-5 rounded-2xl transition-all duration-300 relative border ${
+                className={`text-left p-5 rounded-2xl transition-all duration-300 relative border shadow-md ${
                   isSelected
-                    ? "bg-zinc-900 border-blue-500/60 shadow-xl shadow-blue-500/10 ring-1 ring-blue-500/40"
-                    : "bg-zinc-950/60 hover:bg-zinc-900/60 border-white/[0.08] hover:border-white/[0.15]"
+                    ? "bg-slate-900 border-blue-500/80 shadow-xl shadow-blue-500/20 ring-1 ring-blue-500/50"
+                    : "bg-slate-900/80 hover:bg-slate-850 border-white/[0.12] hover:border-white/[0.22]"
                 }`}
               >
                 {/* Status Indicator */}
@@ -85,13 +85,13 @@ export default function JourneyTimeline() {
         </div>
 
         {/* Selected Experience Detail Panel */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-zinc-950 border border-white/[0.1] shadow-2xl relative overflow-hidden backdrop-blur-xl">
+        <div className="p-6 sm:p-8 rounded-2xl bg-slate-900/90 border border-white/[0.14] shadow-2xl relative overflow-hidden backdrop-blur-xl">
           {/* Subtle Ambient Glow */}
-          <div className="absolute top-0 right-0 w-80 h-80 bg-blue-500/5 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
 
-          <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6 pb-6 border-b border-white/[0.08]">
+          <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6 pb-6 border-b border-white/[0.1]">
             <div>
-              <div className="flex items-center gap-2 text-xs font-mono text-blue-400 mb-1">
+              <div className="flex items-center gap-2 text-xs font-mono text-cyan-400 mb-1">
                 <Calendar className="w-3.5 h-3.5" />
                 <span>{currentExp.period}</span>
                 <span className="text-zinc-600">|</span>
@@ -101,7 +101,7 @@ export default function JourneyTimeline() {
               <h3 className="text-2xl sm:text-3xl font-extrabold text-white">
                 {currentExp.role}
               </h3>
-              <div className="text-sm font-mono text-cyan-400 font-medium mt-1">
+              <div className="text-sm font-mono text-cyan-300 font-semibold mt-1">
                 @ {currentExp.company}
               </div>
             </div>
@@ -110,7 +110,7 @@ export default function JourneyTimeline() {
               {currentExp.techStack.map((tech) => (
                 <span
                   key={tech}
-                  className="px-2.5 py-1 rounded-lg bg-zinc-900 border border-white/[0.08] text-xs font-mono text-zinc-300"
+                  className="px-2.5 py-1 rounded-lg bg-slate-800/90 border border-white/[0.1] text-xs font-mono text-zinc-200"
                 >
                   {tech}
                 </span>
@@ -120,21 +120,21 @@ export default function JourneyTimeline() {
 
           {/* Narrative Overview */}
           <div className="py-5">
-            <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
+            <p className="text-sm sm:text-base text-zinc-100 leading-relaxed font-normal">
               {currentExp.description}
             </p>
           </div>
 
           {/* Key Achievements List */}
           <div className="space-y-3 pt-2">
-            <h4 className="text-xs font-mono tracking-wider text-zinc-400 uppercase">
+            <h4 className="text-xs font-mono tracking-wider text-cyan-400 uppercase font-semibold">
               {"// KEY ACHIEVEMENTS & PRODUCTION CONTRIBUTIONS"}
             </h4>
             <div className="grid grid-cols-1 gap-3">
               {currentExp.achievements.map((item, index) => (
                 <div
                   key={index}
-                  className="flex items-start gap-3 p-3.5 rounded-xl bg-zinc-900/50 border border-white/[0.04] text-sm text-zinc-300 hover:border-white/[0.1] transition-all"
+                  className="flex items-start gap-3 p-3.5 rounded-xl bg-slate-950/80 border border-white/[0.1] text-sm text-zinc-200 hover:border-white/[0.2] transition-all"
                 >
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 mt-0.5 shrink-0" />
                   <span className="leading-relaxed">{item}</span>

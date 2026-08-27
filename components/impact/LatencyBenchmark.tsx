@@ -18,33 +18,33 @@ export default function LatencyBenchmark() {
   };
 
   return (
-    <div className="p-6 sm:p-8 rounded-2xl bg-zinc-950/90 border border-white/[0.1] shadow-2xl backdrop-blur-xl">
+    <div className="p-6 sm:p-8 rounded-2xl bg-slate-900/90 border border-white/[0.14] shadow-2xl backdrop-blur-xl">
       {/* Case Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
         <div>
-          <div className="flex items-center gap-2 text-[11px] font-mono text-cyan-400 uppercase tracking-wider mb-1">
+          <div className="flex items-center gap-2 text-xs font-mono text-cyan-400 uppercase tracking-wider mb-1 font-semibold">
             <Database className="w-3.5 h-3.5" />
             <span>CASE STUDY 01 // HIGH-VOLUME QUERY TUNING</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-bold text-white">
             Ledger Optimization: 48.6s $\rightarrow$ 1.1s
           </h3>
-          <p className="text-xs text-zinc-400 mt-1">
+          <p className="text-sm text-zinc-300 mt-1">
             Eliminating full-table memory scans across 1,000,000+ financial transaction rows.
           </p>
         </div>
 
         {/* Mode Switcher */}
-        <div className="flex items-center bg-zinc-900 p-1 rounded-xl border border-white/[0.08] w-fit">
+        <div className="flex items-center bg-slate-950 p-1.5 rounded-xl border border-white/[0.12] w-fit">
           <button
             onClick={() => {
               setActiveTab("after");
               setMeasuredLatency(null);
             }}
-            className={`px-3 py-1.5 rounded-lg text-xs font-mono font-medium transition-all ${
+            className={`px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all cursor-pointer ${
               activeTab === "after"
-                ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 shadow-sm"
-                : "text-zinc-400 hover:text-zinc-200"
+                ? "bg-emerald-500/25 text-emerald-200 border border-emerald-500/50 shadow-sm"
+                : "text-zinc-300 hover:text-white"
             }`}
           >
             Optimized (1.1s)
@@ -54,10 +54,10 @@ export default function LatencyBenchmark() {
               setActiveTab("before");
               setMeasuredLatency(null);
             }}
-            className={`px-3 py-1.5 rounded-lg text-xs font-mono font-medium transition-all ${
+            className={`px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all cursor-pointer ${
               activeTab === "before"
-                ? "bg-rose-500/20 text-rose-300 border border-rose-500/40 shadow-sm"
-                : "text-zinc-400 hover:text-zinc-200"
+                ? "bg-rose-500/25 text-rose-200 border border-rose-500/50 shadow-sm"
+                : "text-zinc-300 hover:text-white"
             }`}
           >
             Unoptimized (48.6s)
@@ -68,10 +68,10 @@ export default function LatencyBenchmark() {
       {/* Interactive Execution Panel */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         {/* Visual Benchmark Diagram */}
-        <div className="lg:col-span-7 bg-zinc-900/80 p-5 rounded-xl border border-white/[0.06] flex flex-col gap-4">
-          <div className="flex items-center justify-between text-xs font-mono">
-            <span className="text-zinc-400">QUERY EXECUTION TIMELINE</span>
-            <span className={activeTab === "after" ? "text-emerald-400" : "text-rose-400"}>
+        <div className="lg:col-span-7 bg-slate-950/80 p-5.5 rounded-xl border border-white/[0.1] flex flex-col gap-4">
+          <div className="flex items-center justify-between text-xs font-mono font-semibold">
+            <span className="text-zinc-300">QUERY EXECUTION TIMELINE</span>
+            <span className={activeTab === "after" ? "text-emerald-400 font-bold" : "text-rose-400 font-bold"}>
               {activeTab === "after" ? "PRECOMPUTED CTE + REDIS" : "FULL TABLE RUNTIME SCAN"}
             </span>
           </div>
@@ -79,41 +79,41 @@ export default function LatencyBenchmark() {
           {/* Bar comparison visualizer */}
           <div className="space-y-3">
             <div>
-              <div className="flex justify-between text-[11px] font-mono text-zinc-400 mb-1">
+              <div className="flex justify-between text-xs font-mono text-zinc-200 mb-1">
                 <span>Unindexed Runtime Aggregation</span>
                 <span className="text-rose-400 font-bold">48,600 ms (Timeout risk)</span>
               </div>
-              <div className="h-4 bg-zinc-800 rounded-md overflow-hidden p-0.5">
+              <div className="h-4 bg-slate-800 rounded-md overflow-hidden p-0.5 border border-white/[0.08]">
                 <div className="h-full bg-rose-500 rounded w-full animate-pulse" />
               </div>
             </div>
 
             <div>
-              <div className="flex justify-between text-[11px] font-mono text-zinc-400 mb-1">
+              <div className="flex justify-between text-xs font-mono text-zinc-200 mb-1">
                 <span>Summary Tables + Composite B-Tree + Redis</span>
                 <span className="text-emerald-400 font-bold">1,120 ms (44× Faster)</span>
               </div>
-              <div className="h-4 bg-zinc-800 rounded-md overflow-hidden p-0.5">
+              <div className="h-4 bg-slate-800 rounded-md overflow-hidden p-0.5 border border-white/[0.08]">
                 <div className="h-full bg-emerald-400 rounded w-[4%]" />
               </div>
             </div>
           </div>
 
           {/* SQL / Execution Logic Preview */}
-          <div className="p-3 rounded-lg bg-black/60 font-mono text-[11px] text-zinc-300 border border-white/[0.04] overflow-x-auto">
+          <div className="p-3.5 rounded-lg bg-black/80 font-mono text-xs text-zinc-100 border border-white/[0.1] overflow-x-auto leading-relaxed">
             {activeTab === "after" ? (
               <code>
-                <span className="text-emerald-400">SELECT</span> account_id, closing_debit, closing_credit<br />
-                <span className="text-emerald-400">FROM</span> ledger_daily_summaries /* Covered Index Scan */<br />
-                <span className="text-emerald-400">WHERE</span> tenant_id = 42 <span className="text-blue-400">AND</span> fiscal_year = 2024<br />
-                <span className="text-zinc-500">-- Execution: Index Only Scan (0.8ms) + Redis Buffer (0.3ms)</span>
+                <span className="text-emerald-400 font-bold">SELECT</span> account_id, closing_debit, closing_credit<br />
+                <span className="text-emerald-400 font-bold">FROM</span> ledger_daily_summaries /* Covered Index Scan */<br />
+                <span className="text-emerald-400 font-bold">WHERE</span> tenant_id = 42 <span className="text-blue-400 font-bold">AND</span> fiscal_year = 2024<br />
+                <span className="text-zinc-400">-- Execution: Index Only Scan (0.8ms) + Redis Buffer (0.3ms)</span>
               </code>
             ) : (
               <code>
-                <span className="text-rose-400">SELECT</span> account_id, <span className="text-yellow-400">SUM</span>(amount) ...<br />
-                <span className="text-rose-400">FROM</span> journal_entries j <span className="text-rose-400">JOIN</span> voucher_lines v ...<br />
-                <span className="text-rose-400">GROUP BY</span> account_id<br />
-                <span className="text-zinc-500">-- Execution: Seq Scan on 1,048,576 rows (Memory Spill to Disk)</span>
+                <span className="text-rose-400 font-bold">SELECT</span> account_id, <span className="text-yellow-400 font-bold">SUM</span>(amount) ...<br />
+                <span className="text-rose-400 font-bold">FROM</span> journal_entries j <span className="text-rose-400 font-bold">JOIN</span> voucher_lines v ...<br />
+                <span className="text-rose-400 font-bold">GROUP BY</span> account_id<br />
+                <span className="text-zinc-400">-- Execution: Seq Scan on 1,048,576 rows (Memory Spill to Disk)</span>
               </code>
             )}
           </div>
@@ -122,9 +122,9 @@ export default function LatencyBenchmark() {
         {/* Live Simulator & Metrics */}
         <div className="lg:col-span-5 flex flex-col gap-4">
           <div className="grid grid-cols-2 gap-3">
-            <div className="p-3.5 rounded-xl bg-zinc-900 border border-white/[0.06] text-center">
-              <span className="text-[10px] font-mono text-zinc-400">DB CPU PEAK</span>
-              <div className="text-lg font-bold font-mono text-white mt-0.5">
+            <div className="p-4 rounded-xl bg-slate-950/80 border border-white/[0.1] text-center shadow-sm">
+              <span className="text-xs font-mono text-zinc-300 uppercase font-semibold">DB CPU PEAK</span>
+              <div className="text-lg font-bold font-mono text-white mt-1">
                 {activeTab === "after" ? (
                   <span className="text-emerald-400">14% (Stable)</span>
                 ) : (
@@ -133,9 +133,9 @@ export default function LatencyBenchmark() {
               </div>
             </div>
 
-            <div className="p-3.5 rounded-xl bg-zinc-900 border border-white/[0.06] text-center">
-              <span className="text-[10px] font-mono text-zinc-400">SPEEDUP FACTOR</span>
-              <div className="text-lg font-bold font-mono text-cyan-400 mt-0.5">
+            <div className="p-4 rounded-xl bg-slate-950/80 border border-white/[0.1] text-center shadow-sm">
+              <span className="text-xs font-mono text-zinc-300 uppercase font-semibold">SPEEDUP FACTOR</span>
+              <div className="text-lg font-bold font-mono text-cyan-300 mt-1">
                 ~44× Speedup
               </div>
             </div>

@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --background: #05060a;
-  --surface: #0a0d16;
-  --surface-raised: #101524;
-  --foreground: #f3f4f6;
+  --background: #080c16;
+  --surface: #0f172a;
+  --surface-raised: #1e293b;
+  --foreground: #f8fafc;
   --muted: #94a3b8;
   --accent: #3b82f6;
   --accent-cyan: #06b6d4;
   --accent-emerald: #10b981;
-  --border-dim: rgba(255, 255, 255, 0.08);
-  --border-bright: rgba(255, 255, 255, 0.18);
+  --border-dim: rgba(255, 255, 255, 0.12);
+  --border-bright: rgba(59, 130, 246, 0.35);
 }
 
 @theme inline {
@@ -40,14 +40,14 @@ body {
 
 /* Custom Telemetry & Glass Utilities */
 .glass-panel {
-  background: rgba(10, 13, 22, 0.65);
+  background: rgba(15, 23, 42, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-dim);
 }
 
 .glass-panel-interactive {
-  background: rgba(10, 13, 22, 0.65);
+  background: rgba(15, 23, 42, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-dim);
@@ -56,8 +56,8 @@ body {
 
 .glass-panel-interactive:hover {
   border-color: var(--border-bright);
-  background: rgba(16, 21, 36, 0.85);
-  box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.15);
+  background: rgba(30, 41, 59, 0.95);
+  box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.25);
 }
 
 /* Scanline / Grid effect */

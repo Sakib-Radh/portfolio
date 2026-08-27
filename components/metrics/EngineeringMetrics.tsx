@@ -53,18 +53,18 @@ export default function EngineeringMetrics() {
               <div
                 key={metric.id}
                 onClick={() => setActiveMetric(isSelected ? null : metric.id)}
-                className={`cursor-pointer group relative p-4 rounded-xl transition-all duration-300 ${
+                className={`cursor-pointer group relative p-4 rounded-xl transition-all duration-300 shadow-md ${
                   isSelected
-                    ? "bg-zinc-900 border-blue-500/60 ring-1 ring-blue-500/40 shadow-xl shadow-blue-500/10"
-                    : "bg-zinc-950/60 hover:bg-zinc-900/80 border border-white/[0.08] hover:border-white/[0.18]"
+                    ? "bg-slate-900 border-blue-500/70 ring-1 ring-blue-500/50 shadow-xl shadow-blue-500/20"
+                    : "bg-slate-900/90 hover:bg-slate-850 border border-white/[0.14] hover:border-blue-400/50 hover:shadow-lg"
                 }`}
               >
                 {/* Metric Header */}
                 <div className="flex items-center justify-between mb-2">
-                  <div className="p-1.5 rounded-lg bg-white/[0.04] border border-white/[0.06]">
+                  <div className="p-2 rounded-lg bg-white/[0.06] border border-white/[0.08]">
                     {getMetricIcon(metric.id)}
                   </div>
-                  <span className="text-[10px] font-mono text-zinc-400 uppercase tracking-wider">
+                  <span className="text-xs font-mono text-zinc-300 uppercase tracking-wider font-semibold">
                     {metric.id}
                   </span>
                 </div>
@@ -75,17 +75,17 @@ export default function EngineeringMetrics() {
                 </div>
 
                 {/* Label */}
-                <div className="text-xs font-semibold text-zinc-200 mt-1">
+                <div className="text-xs sm:text-sm font-bold text-white mt-1">
                   {metric.label}
                 </div>
 
                 {/* Sublabel */}
-                <div className="text-[11px] text-zinc-400 font-mono mt-0.5 truncate">
+                <div className="text-xs text-cyan-300/90 font-mono mt-0.5 truncate">
                   {metric.sublabel}
                 </div>
 
                 {/* Micro Progress Bar Indicator */}
-                <div className="w-full bg-white/[0.06] h-1 rounded-full mt-3 overflow-hidden">
+                <div className="w-full bg-white/[0.08] h-1.5 rounded-full mt-3 overflow-hidden">
                   <div
                     className="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full transition-all duration-700"
                     style={{ width: "100%" }}

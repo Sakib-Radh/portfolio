@@ -34,7 +34,7 @@ export default function ImpactSection() {
   ];
 
   return (
-    <section id="impact" className="relative py-24 bg-[#05070d]">
+    <section id="impact" className="relative py-24 bg-[#070b14] border-t border-white/[0.08]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col mb-10">
@@ -45,21 +45,21 @@ export default function ImpactSection() {
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
             Engineering Solved in Production
           </h2>
-          <p className="text-sm text-zinc-400 max-w-2xl mt-2">
+          <p className="text-sm sm:text-base text-zinc-300 max-w-2xl mt-2">
             Real architectural bottlenecks solved under heavy enterprise loads. Explore interactive simulations of query optimizations, concurrency locks, and distributed synchronization.
           </p>
         </div>
 
         {/* Tab Selector */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-6 border-b border-white/[0.08] scrollbar-none">
+        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-6 border-b border-white/[0.1] scrollbar-none">
           {studies.map((item, idx) => (
             <button
               key={idx}
               onClick={() => setActiveTab(idx)}
-              className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-mono font-medium whitespace-nowrap transition-all ${
+              className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-medium whitespace-nowrap transition-all cursor-pointer ${
                 activeTab === idx
-                  ? "bg-zinc-900 border border-blue-500/50 text-white shadow-lg shadow-blue-500/10"
-                  : "bg-zinc-950 text-zinc-400 hover:text-zinc-200 border border-white/[0.04] hover:border-white/[0.1]"
+                  ? "bg-slate-900 border border-blue-500/80 text-white shadow-lg shadow-blue-500/20 font-semibold ring-1 ring-blue-500/50"
+                  : "bg-slate-900/80 text-zinc-300 hover:text-white border border-white/[0.12] hover:border-white/[0.25]"
               }`}
             >
               {item.icon}

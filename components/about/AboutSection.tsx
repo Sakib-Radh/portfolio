@@ -33,7 +33,7 @@ export default function AboutSection() {
   ];
 
   return (
-    <section id="about" className="relative py-24 bg-[#070912] border-t border-white/[0.08]">
+    <section id="about" className="relative py-24 bg-[#080c18] border-t border-white/[0.1]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Column: Narrative */}
@@ -48,22 +48,22 @@ export default function AboutSection() {
               </h2>
             </div>
 
-            <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-              I am <span className="text-white font-semibold">{PORTFOLIO_DATA.personal.name}</span>, a Full-Stack Software Engineer with over 5 years of production experience based in Dhaka, Bangladesh. I graduated with a B.Sc. in Computer Science & Engineering from{" "}
-              <span className="text-cyan-400 font-mono">Rajshahi University of Engineering & Technology (RUET)</span> in 2021.
+            <p className="text-base text-zinc-200 leading-relaxed">
+              I am <span className="text-white font-bold">{PORTFOLIO_DATA.personal.name}</span>, a Full-Stack Software Engineer with over 5 years of production experience based in Dhaka, Bangladesh. I graduated with a B.Sc. in Computer Science & Engineering from{" "}
+              <span className="text-cyan-300 font-mono font-semibold">Rajshahi University of Engineering & Technology (RUET)</span> in 2021.
             </p>
 
-            <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
+            <p className="text-base text-zinc-200 leading-relaxed">
               Throughout my work leading core architecture at Musketeers Idea Ltd and DreamOnline Ltd, I have specialized in building mission-critical enterprise systems: financial ERPs, hospital patient workflows, high-throughput double-entry accounting ledgers, and resilient payment gateway abstractions.
             </p>
 
-            <p className="text-sm sm:text-base text-zinc-400 leading-relaxed">
+            <p className="text-base text-zinc-300 leading-relaxed">
               I believe that software craftsmanship is measured by what happens under extreme stress: when thousands of concurrent webhooks collide, when financial records exceed millions of rows, or when network connections drop mid-transaction. My systems are designed from day one to handle those edge cases gracefully.
             </p>
 
-            <div className="p-4 rounded-xl bg-zinc-900/60 border border-white/[0.08] flex items-center gap-3">
+            <div className="p-4 rounded-xl bg-slate-900/90 border border-white/[0.14] flex items-center gap-3 shadow-md">
               <Award className="w-5 h-5 text-amber-400 shrink-0" />
-              <div className="text-xs font-mono text-zinc-300">
+              <div className="text-xs sm:text-sm font-mono text-zinc-200">
                 B.Sc. in CSE, RUET (2021) • 5+ Years Production Experience • 70+ Enterprise Clients Served
               </div>
             </div>
@@ -74,15 +74,15 @@ export default function AboutSection() {
             {philosophies.map((p, idx) => (
               <div
                 key={idx}
-                className="p-5 rounded-xl bg-zinc-950/80 border border-white/[0.08] hover:border-white/[0.16] transition-all"
+                className="p-5 rounded-xl bg-slate-900/90 border border-white/[0.14] hover:border-blue-400/40 transition-all shadow-md"
               >
                 <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2 rounded-lg bg-white/[0.04] border border-white/[0.06]">
+                  <div className="p-2 rounded-lg bg-white/[0.06] border border-white/[0.08]">
                     {p.icon}
                   </div>
-                  <h3 className="text-sm font-bold text-white tracking-tight">{p.title}</h3>
+                  <h3 className="text-base font-bold text-white tracking-tight">{p.title}</h3>
                 </div>
-                <p className="text-xs text-zinc-400 leading-relaxed font-sans pl-11">
+                <p className="text-xs sm:text-sm text-zinc-200 leading-relaxed font-sans pl-11">
                   {p.description}
                 </p>
               </div>

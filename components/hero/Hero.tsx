@@ -37,33 +37,33 @@ export default function Hero() {
             </div>
 
             {/* Subtitle / Narrative */}
-            <p className="text-base sm:text-lg text-zinc-300 max-w-2xl font-normal leading-relaxed">
+            <p className="text-base sm:text-lg text-zinc-200 max-w-2xl font-normal leading-relaxed">
               {PORTFOLIO_DATA.personal.subheadline}
             </p>
 
             {/* Core Architectural Pillars */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-              <div className="flex items-start gap-2.5 p-3 rounded-xl bg-zinc-950/60 border border-white/[0.08] backdrop-blur-sm">
+              <div className="flex items-start gap-2.5 p-3.5 rounded-xl bg-slate-900/90 border border-white/[0.14] hover:border-blue-500/40 transition-colors shadow-md backdrop-blur-md">
                 <Database className="w-4 h-4 text-blue-400 mt-0.5 shrink-0" />
                 <div className="flex flex-col">
-                  <span className="text-xs font-semibold text-zinc-200">Sub-Second Ledgers</span>
-                  <span className="text-[11px] text-zinc-400 font-mono">1M+ rows in 1.1s</span>
+                  <span className="text-xs sm:text-sm font-bold text-white">Sub-Second Ledgers</span>
+                  <span className="text-xs text-zinc-300 font-mono mt-0.5">1M+ rows in 1.1s</span>
                 </div>
               </div>
 
-              <div className="flex items-start gap-2.5 p-3 rounded-xl bg-zinc-950/60 border border-white/[0.08] backdrop-blur-sm">
+              <div className="flex items-start gap-2.5 p-3.5 rounded-xl bg-slate-900/90 border border-white/[0.14] hover:border-emerald-500/40 transition-colors shadow-md backdrop-blur-md">
                 <ShieldCheck className="w-4 h-4 text-emerald-400 mt-0.5 shrink-0" />
                 <div className="flex flex-col">
-                  <span className="text-xs font-semibold text-zinc-200">Zero Race Conditions</span>
-                  <span className="text-[11px] text-zinc-400 font-mono">Pessimistic DB Locks</span>
+                  <span className="text-xs sm:text-sm font-bold text-white">Zero Race Conditions</span>
+                  <span className="text-xs text-zinc-300 font-mono mt-0.5">Pessimistic DB Locks</span>
                 </div>
               </div>
 
-              <div className="flex items-start gap-2.5 p-3 rounded-xl bg-zinc-950/60 border border-white/[0.08] backdrop-blur-sm">
+              <div className="flex items-start gap-2.5 p-3.5 rounded-xl bg-slate-900/90 border border-white/[0.14] hover:border-cyan-500/40 transition-colors shadow-md backdrop-blur-md">
                 <Layers className="w-4 h-4 text-cyan-400 mt-0.5 shrink-0" />
                 <div className="flex flex-col">
-                  <span className="text-xs font-semibold text-zinc-200">12+ Modular ERP</span>
-                  <span className="text-[11px] text-zinc-400 font-mono">70+ Live Enterprises</span>
+                  <span className="text-xs sm:text-sm font-bold text-white">12+ Modular ERP</span>
+                  <span className="text-xs text-zinc-300 font-mono mt-0.5">70+ Live Enterprises</span>
                 </div>
               </div>
             </div>

@@ -56,17 +56,17 @@ export default function ContactSection() {
           {/* Left Column: Direct Info Cards */}
           <div className="lg:col-span-5 space-y-4">
             {/* Email Card with Copy button */}
-            <div className="p-5 rounded-2xl bg-zinc-950/80 border border-white/[0.08] hover:border-white/[0.16] transition-all">
+            <div className="p-5 rounded-2xl bg-slate-900/90 border border-white/[0.14] hover:border-blue-400/40 transition-all shadow-md">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 border border-blue-500/20">
+                  <div className="p-2.5 rounded-xl bg-blue-500/15 text-blue-400 border border-blue-500/30">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-[10px] font-mono text-zinc-400 uppercase">DIRECT EMAIL</div>
+                    <div className="text-xs font-mono text-cyan-400 uppercase font-semibold">DIRECT EMAIL</div>
                     <a
                       href={`mailto:${PORTFOLIO_DATA.personal.email}`}
-                      className="text-sm font-bold text-white hover:text-blue-400 transition-colors font-mono"
+                      className="text-sm sm:text-base font-bold text-white hover:text-cyan-300 transition-colors font-mono"
                     >
                       {PORTFOLIO_DATA.personal.email}
                     </a>
@@ -74,7 +74,7 @@ export default function ContactSection() {
                 </div>
                 <button
                   onClick={copyEmail}
-                  className="p-2 rounded-lg bg-zinc-900 border border-white/[0.08] text-zinc-300 hover:text-white transition-all cursor-pointer"
+                  className="p-2 rounded-lg bg-slate-800 border border-white/[0.1] text-zinc-200 hover:text-white transition-all cursor-pointer"
                   title="Copy email to clipboard"
                 >
                   {copied ? (
@@ -87,16 +87,16 @@ export default function ContactSection() {
             </div>
 
             {/* Phone Card */}
-            <div className="p-5 rounded-2xl bg-zinc-950/80 border border-white/[0.08] hover:border-white/[0.16] transition-all">
+            <div className="p-5 rounded-2xl bg-slate-900/90 border border-white/[0.14] hover:border-emerald-400/40 transition-all shadow-md">
               <div className="flex items-center gap-3">
-                <div className="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                <div className="p-2.5 rounded-xl bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="text-[10px] font-mono text-zinc-400 uppercase">PHONE / WHATSAPP</div>
+                  <div className="text-xs font-mono text-emerald-400 uppercase font-semibold">PHONE / WHATSAPP</div>
                   <a
                     href={`tel:${PORTFOLIO_DATA.personal.phone.replace(/\s+/g, "")}`}
-                    className="text-sm font-bold text-white hover:text-emerald-400 transition-colors font-mono"
+                    className="text-sm sm:text-base font-bold text-white hover:text-emerald-300 transition-colors font-mono"
                   >
                     {PORTFOLIO_DATA.personal.phone}
                   </a>
@@ -110,12 +110,12 @@ export default function ContactSection() {
                 href={PORTFOLIO_DATA.personal.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-4 rounded-xl bg-zinc-950/80 border border-white/[0.08] hover:border-white/[0.2] transition-all flex items-center gap-3 group"
+                className="p-4 rounded-xl bg-slate-900/90 border border-white/[0.14] hover:border-white/[0.3] transition-all flex items-center gap-3 group shadow-sm"
               >
-                <Github className="w-5 h-5 text-zinc-400 group-hover:text-white" />
+                <Github className="w-5 h-5 text-zinc-300 group-hover:text-white" />
                 <div>
-                  <div className="text-[10px] font-mono text-zinc-400">GITHUB</div>
-                  <div className="text-xs font-bold text-white font-mono">@Sakib-Radh</div>
+                  <div className="text-xs font-mono text-zinc-400">GITHUB</div>
+                  <div className="text-xs sm:text-sm font-bold text-white font-mono">@Sakib-Radh</div>
                 </div>
               </a>
 
@@ -123,24 +123,24 @@ export default function ContactSection() {
                 href={PORTFOLIO_DATA.personal.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-4 rounded-xl bg-zinc-950/80 border border-white/[0.08] hover:border-white/[0.2] transition-all flex items-center gap-3 group"
+                className="p-4 rounded-xl bg-slate-900/90 border border-white/[0.14] hover:border-blue-400/50 transition-all flex items-center gap-3 group shadow-sm"
               >
                 <Linkedin className="w-5 h-5 text-blue-400 group-hover:text-blue-300" />
                 <div>
-                  <div className="text-[10px] font-mono text-zinc-400">LINKEDIN</div>
-                  <div className="text-xs font-bold text-white font-mono">/in/sadmansakibradh</div>
+                  <div className="text-xs font-mono text-blue-400">LINKEDIN</div>
+                  <div className="text-xs sm:text-sm font-bold text-white font-mono">/in/sadmansakibradh</div>
                 </div>
               </a>
             </div>
 
             {/* Location & Timezone Telemetry */}
-            <div className="p-4 rounded-xl bg-zinc-900/60 border border-white/[0.06] text-xs font-mono text-zinc-400 space-y-1.5">
-              <div className="flex items-center gap-2 text-zinc-300">
-                <MapPin className="w-3.5 h-3.5 text-rose-400" />
-                <span>{PORTFOLIO_DATA.personal.location}</span>
+            <div className="p-4 rounded-xl bg-slate-900/80 border border-white/[0.1] text-xs sm:text-sm font-mono text-zinc-300 space-y-2">
+              <div className="flex items-center gap-2 text-zinc-200">
+                <MapPin className="w-4 h-4 text-rose-400" />
+                <span className="font-semibold">{PORTFOLIO_DATA.personal.location}</span>
               </div>
               <div className="flex items-center gap-2 text-emerald-400">
-                <Clock className="w-3.5 h-3.5" />
+                <Clock className="w-4 h-4" />
                 <span>Timezone: Bangladesh Standard Time (UTC+6)</span>
               </div>
             </div>
@@ -149,7 +149,7 @@ export default function ContactSection() {
             <a
               href={PORTFOLIO_DATA.personal.cvUrl}
               download="Sadman_Sakib_Radh_Full_Stack_CV.pdf"
-              className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white font-mono text-xs font-semibold border border-white/[0.1] shadow-lg transition-all"
+              className="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-mono text-xs font-semibold border border-white/[0.15] shadow-lg transition-all"
             >
               <Download className="w-4 h-4 text-blue-400" />
               <span>DOWNLOAD PRODUCTION CV (PDF)</span>
@@ -157,17 +157,17 @@ export default function ContactSection() {
           </div>
 
           {/* Right Column: Direct Message Launcher */}
-          <div className="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-zinc-950 border border-white/[0.1] shadow-2xl backdrop-blur-xl">
-            <div className="pb-4 mb-5 border-b border-white/[0.08]">
-              <h3 className="text-lg font-bold text-white tracking-tight">Direct Message Dispatcher</h3>
-              <p className="text-xs text-zinc-400 font-mono mt-1">
-                Composes a pre-populated email directly to {PORTFOLIO_DATA.personal.email}.
+          <div className="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-slate-900/90 border border-white/[0.14] shadow-2xl backdrop-blur-xl">
+            <div className="pb-4 mb-5 border-b border-white/[0.1]">
+              <h3 className="text-xl font-bold text-white tracking-tight">Direct Message Dispatcher</h3>
+              <p className="text-sm text-zinc-300 font-sans mt-1">
+                Composes a pre-populated email directly to <span className="text-cyan-300 font-mono">{PORTFOLIO_DATA.personal.email}</span>.
               </p>
             </div>
 
             <form onSubmit={handleSendEmail} className="space-y-4 font-mono text-xs">
               <div>
-                <label className="block text-zinc-400 uppercase text-[10px] mb-1.5">
+                <label className="block text-zinc-300 uppercase text-xs font-semibold mb-1.5">
                   Subject / Topic
                 </label>
                 <input
@@ -175,12 +175,12 @@ export default function ContactSection() {
                   value={subject}
                   onChange={(e) => setSubject(e.target.value)}
                   placeholder="e.g. Senior Full-Stack Engineer Role / Technical Consultation"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900/90 border border-white/[0.08] text-white focus:outline-none focus:border-blue-500 transition-colors"
+                  className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/[0.14] text-white text-sm focus:outline-none focus:border-blue-400 transition-colors"
                 />
               </div>
 
               <div>
-                <label className="block text-zinc-400 uppercase text-[10px] mb-1.5">
+                <label className="block text-zinc-300 uppercase text-xs font-semibold mb-1.5">
                   Message Body
                 </label>
                 <textarea
@@ -188,15 +188,15 @@ export default function ContactSection() {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Hi Sakib, I came across your portfolio and wanted to discuss a production opportunity..."
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900/90 border border-white/[0.08] text-white focus:outline-none focus:border-blue-500 transition-colors font-sans text-sm resize-none"
+                  className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/[0.14] text-white focus:outline-none focus:border-blue-400 transition-colors font-sans text-sm resize-none"
                 />
               </div>
 
               <button
                 type="submit"
-                className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-mono text-xs font-semibold shadow-lg shadow-blue-600/25 transition-all cursor-pointer"
+                className="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-mono text-xs sm:text-sm font-semibold shadow-lg shadow-blue-600/30 transition-all cursor-pointer"
               >
-                <Send className="w-3.5 h-3.5" />
+                <Send className="w-4 h-4" />
                 <span>LAUNCH IN DEFAULT EMAIL CLIENT</span>
               </button>
             </form>
