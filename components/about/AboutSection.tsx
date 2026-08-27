@@ -49,7 +49,7 @@ export default function AboutSection() {
             </div>
 
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-              I am <span className="text-white font-semibold">{PORTFOLIO_DATA.personal.name}</span>, a Full-Stack Software Engineer with over 5 years of production experience based in Bangladesh. I graduated with a B.Sc. in Computer Science & Engineering from{" "}
+              I am <span className="text-white font-semibold">{PORTFOLIO_DATA.personal.name}</span>, a Full-Stack Software Engineer with over 5 years of production experience based in Dhaka, Bangladesh. I graduated with a B.Sc. in Computer Science & Engineering from{" "}
               <span className="text-cyan-400 font-mono">Rajshahi University of Engineering & Technology (RUET)</span> in 2021.
             </p>
 

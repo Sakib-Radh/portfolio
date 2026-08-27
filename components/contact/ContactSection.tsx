@@ -128,7 +128,7 @@ export default function ContactSection() {
                 <Linkedin className="w-5 h-5 text-blue-400 group-hover:text-blue-300" />
                 <div>
                   <div className="text-[10px] font-mono text-zinc-400">LINKEDIN</div>
-                  <div className="text-xs font-bold text-white font-mono">/in/sakib-radh</div>
+                  <div className="text-xs font-bold text-white font-mono">/in/sadmansakibradh</div>
                 </div>
               </a>
             </div>

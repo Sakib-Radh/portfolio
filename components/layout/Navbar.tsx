@@ -117,7 +117,7 @@ export default function Navbar() {
           <div className="flex items-center gap-2 lg:hidden">
             <a
               href={PORTFOLIO_DATA.personal.cvUrl}
-              download
+              download="Sadman_Sakib_Radh_Full_Stack_CV.pdf"
               aria-label="Download CV"
               className="p-2 rounded-lg bg-zinc-900 border border-white/[0.08] text-blue-400"
             >

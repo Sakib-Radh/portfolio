@@ -337,3 +337,4 @@ export default function InteractiveTerminal() {
     </section>
   );
 }
+

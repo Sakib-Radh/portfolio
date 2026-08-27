@@ -21,7 +21,7 @@ export default function BackgroundGrid() {
         SYS.CORE // LATENCY: 1.1ms // SEC: ONLINE
       </div>
       <div className="absolute top-4 right-4 text-[10px] font-mono text-white/20 tracking-widest uppercase hidden lg:block">
-        NODE.ID: SAKIB-RADH-PROD // 24.89° N, 91.87° E
+        NODE.ID: SAKIB-RADH-PROD // 23.81° N, 90.41° E (DHAKA)
       </div>
     </div>
   );

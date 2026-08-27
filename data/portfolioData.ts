@@ -75,11 +75,11 @@ export const PORTFOLIO_DATA = {
     tagline: "I BUILD SYSTEMS THAT DON'T FALL APART.",
     subheadline:
       "Specializing in enterprise ERP engineering, high-throughput financial ledgers, idempotent payment systems, and resilient cloud architectures with Laravel, Next.js, React, and PostgreSQL.",
-    location: "Rajshahi / Dhaka, Bangladesh (UTC+6)",
+    location: "Dhaka, Bangladesh",
     email: "sakibradh@gmail.com",
     phone: "+880 1766 175701",
     github: "https://github.com/Sakib-Radh",
-    linkedin: "https://linkedin.com/in/sakib-radh",
+    linkedin: "https://www.linkedin.com/in/sadmansakibradh",
     avatar: "/images/sakib-radh.jpg",
     cvUrl: "/Sadman_Sakib_Radh_Full_Stack_CV.pdf",
     availability: "Available for Senior / Full-Stack Opportunities",
@@ -519,7 +519,7 @@ export const PORTFOLIO_DATA = {
         "High-throughput event notification scheduler with bulk CSV contact ingestion and asynchronous queue dispatching. Built with Laravel, Vue.js, MySQL, and Laravel Sanctum for secure token-based authentication.",
       metrics: ["Chunked CSV Ingestion", "Async Queue Dispatching", "Sanctum Auth"],
       tags: ["Laravel", "Vue.js 3", "MySQL", "Laravel Sanctum", "Queued Jobs"],
-      githubUrl: "https://github.com/Sakib-Radh",
+      githubUrl: "https://github.com/Sakib-Radh/event-reminder-app",
       featured: false,
       architectureHighlights: [
         "Chunked stream processing handles multi-thousand-row CSV uploads without memory spikes.",
