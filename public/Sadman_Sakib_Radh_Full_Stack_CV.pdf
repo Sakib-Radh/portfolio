@@ -1,0 +1,230 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+7 0 obj
+<< /Length 2600 >>
+stream
+BT
+/F1 20 Tf
+50 740 Td
+(SADMAN SAKIB RADH) Tj
+ET
+
+BT
+/F1 11 Tf
+50 722 Td
+(Full-Stack Software Engineer | Enterprise ERP & High-Throughput Systems) Tj
+ET
+
+BT
+/F5 9 Tf
+/F2 9 Tf
+50 706 Td
+(Email: sakibradh@gmail.com  |  Phone: +880 1766 175701  |  Location: Dhaka / Rajshahi, Bangladesh) Tj
+50 694 Td
+(GitHub: github.com/Sakib-Radh  |  LinkedIn: linkedin.com/in/sakib-radh) Tj
+ET
+
+BT
+/F1 11 Tf
+50 670 Td
+(EXECUTIVE SUMMARY) Tj
+ET
+0.2 w
+50 665 m 562 665 l S
+
+BT
+/F2 9 Tf
+50 650 Td
+(Full-Stack Software Engineer with 5+ years of production experience architecting mission-critical enterprise systems,) Tj
+50 638 Td
+(specializing in multi-tenant ERP platforms, database optimization, high-throughput ledgers, and concurrency-safe payment flows.) Tj
+50 626 Td
+(Proven track record reducing database query latency from 48.6s to 1.1s on 1M+ transaction rows, engineering 12+ enterprise modules,) Tj
+50 614 Td
+(and maintaining zero duplicate charges across 100,000+ real-time payment transactions via pessimistic row-level locking.) Tj
+ET
+
+BT
+/F1 11 Tf
+50 590 Td
+(CORE TECHNICAL COMPETENCIES) Tj
+ET
+50 585 m 562 585 l S
+
+BT
+/F1 9 Tf
+50 570 Td
+(Backend & Architecture: ) Tj
+/F2 9 Tf
+160 570 Td
+(PHP, Laravel (11/12), Node.js, Express, REST APIs, Microservices, Redis Queues, Horizon) Tj
+ET
+
+BT
+/F1 9 Tf
+50 556 Td
+(Databases & Optimization: ) Tj
+/F2 9 Tf
+160 556 Td
+(PostgreSQL (Row-level Locks, CTEs, Indexing), MySQL 8, Redis Caching, ACID Isolation) Tj
+ET
+
+BT
+/F1 9 Tf
+50 542 Td
+(Frontend Engineering: ) Tj
+/F2 9 Tf
+160 542 Td
+(React.js, Next.js (App Router, RSC), Vue.js 3, TypeScript, JavaScript (ES6+), Tailwind CSS) Tj
+ET
+
+BT
+/F1 9 Tf
+50 528 Td
+(DevOps & Infrastructure: ) Tj
+/F2 9 Tf
+160 528 Td
+(Docker, Docker Compose, Linux (Ubuntu/Debian), Nginx, Git, GitHub CI/CD, Postman) Tj
+ET
+
+BT
+/F1 11 Tf
+50 504 Td
+(PROFESSIONAL EXPERIENCE) Tj
+ET
+50 499 m 562 499 l S
+
+BT
+/F1 10 Tf
+50 484 Td
+(Software Engineer (Core ERP & Systems Platform)) Tj
+/F2 9 Tf
+350 484 Td
+(Musketeers Idea Ltd | 2023 - Present) Tj
+ET
+BT
+/F2 8.5 Tf
+50 470 Td
+(- Lead engineer for miSoftware enterprise ERP serving 70+ organizations across healthcare, retail, and wholesale distribution.) Tj
+50 458 Td
+(- Reduced general ledger balance query times from 40-50 seconds to 1-2 seconds across 1,000,000+ transactional records.) Tj
+50 446 Td
+(- Engineered an idempotent payment engine using PostgreSQL row locks (SELECT FOR UPDATE) preventing duplicate debits.) Tj
+50 434 Td
+(- Architected a metadata-driven dynamic dashboard supporting 16 KPI cards configured via JSON with zero code deployments.) Tj
+50 422 Td
+(- Supervised 30+ Redis background queue workers managing ledger recalculations, payroll runs, and automated notifications.) Tj
+ET
+
+BT
+/F1 10 Tf
+50 398 Td
+(Software Engineer (Intern to Junior Software Engineer)) Tj
+/F2 9 Tf
+350 398 Td
+(DreamOnline Limited | 2021 - 2023) Tj
+ET
+BT
+/F2 8.5 Tf
+50 384 Td
+(- Built multi-tenant educational analytics dashboards serving 50+ academic institutions with granular RBAC permissions.) Tj
+50 372 Td
+(- Developed real-time sports and gym reservation engine with Vue.js and Laravel, ensuring zero double-booking concurrency.) Tj
+50 360 Td
+(- Optimized database queries and composite indexes across MySQL schemas, reducing API response times by 45%.) Tj
+ET
+
+BT
+/F1 11 Tf
+50 336 Td
+(FEATURED PROJECTS) Tj
+ET
+50 331 m 562 331 l S
+
+BT
+/F1 9.5 Tf
+50 316 Td
+(SaaS ERP Platform (Laravel 12, React 19, PostgreSQL, Redis, Docker)) Tj
+ET
+BT
+/F2 8.5 Tf
+50 304 Td
+(- Full-featured multi-tenant ERP with tenant data isolation, double-entry bookkeeping, and automated fiscal closing.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+50 286 Td
+(Warehouse Management System - WMS (Laravel 11, PostgreSQL, Redis, Docker Sail)) Tj
+ET
+BT
+/F2 8.5 Tf
+50 274 Td
+(- Concurrency-safe inventory movement system with row-level locks preventing race-condition negative stock allocations.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+50 256 Td
+(Buddy Script Social Platform (Next.js App Router, Prisma, PostgreSQL, Cloudinary, Vercel)) Tj
+ET
+BT
+/F2 8.5 Tf
+50 244 Td
+(- High-performance social network with server actions, threaded comments, and optimistic UI mutations (Live: buddy-script-ashen.vercel.app).) Tj
+ET
+
+BT
+/F1 11 Tf
+50 220 Td
+(EDUCATION) Tj
+ET
+50 215 m 562 215 l S
+
+BT
+/F1 9.5 Tf
+50 200 Td
+(B.Sc. in Computer Science and Engineering) Tj
+/F2 9 Tf
+350 200 Td
+(Rajshahi University of Engineering & Technology (RUET) | 2016 - 2021) Tj
+ET
+BT
+/F2 8.5 Tf
+50 186 Td
+(- Focused on Data Structures, Algorithms, Relational Database Theory, Operating Systems, and Distributed Computing.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000325 00000 n 
+0000000394 00000 n 
+0000000471 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3150
+%%EOF

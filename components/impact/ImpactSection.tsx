@@ -1,0 +1,77 @@
+"use client";
+
+import React, { useState } from "react";
+import LatencyBenchmark from "./LatencyBenchmark";
+import PaymentLockSim from "./PaymentLockSim";
+import ConfigErpSim from "./ConfigErpSim";
+import IntegrationHub from "./IntegrationHub";
+import { Zap, ShieldCheck, LayoutGrid, Network } from "lucide-react";
+
+export default function ImpactSection() {
+  const [activeTab, setActiveTab] = useState<number>(0);
+
+  const studies = [
+    {
+      title: "Query Latency (48s $\\rightarrow$ 1s)",
+      icon: <Zap className="w-4 h-4 text-blue-400" />,
+      component: <LatencyBenchmark />,
+    },
+    {
+      title: "Payment Concurrency (0 Duplicates)",
+      icon: <ShieldCheck className="w-4 h-4 text-emerald-400" />,
+      component: <PaymentLockSim />,
+    },
+    {
+      title: "Config-Driven ERP (16 Cards)",
+      icon: <LayoutGrid className="w-4 h-4 text-purple-400" />,
+      component: <ConfigErpSim />,
+    },
+    {
+      title: "Multi-Tenant Sync (99.98%)",
+      icon: <Network className="w-4 h-4 text-cyan-400" />,
+      component: <IntegrationHub />,
+    },
+  ];
+
+  return (
+    <section id="impact" className="relative py-24 bg-[#05070d]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Section Header */}
+        <div className="flex flex-col mb-10">
+          <div className="flex items-center gap-2 text-xs font-mono text-emerald-400 tracking-wider uppercase mb-1">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+            <span>FLAGSHIP CASE STUDIES & ARCHITECTURAL IMPACT</span>
+          </div>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Engineering Solved in Production
+          </h2>
+          <p className="text-sm text-zinc-400 max-w-2xl mt-2">
+            Real architectural bottlenecks solved under heavy enterprise loads. Explore interactive simulations of query optimizations, concurrency locks, and distributed synchronization.
+          </p>
+        </div>
+
+        {/* Tab Selector */}
+        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-6 border-b border-white/[0.08] scrollbar-none">
+          {studies.map((item, idx) => (
+            <button
+              key={idx}
+              onClick={() => setActiveTab(idx)}
+              className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-mono font-medium whitespace-nowrap transition-all ${
+                activeTab === idx
+                  ? "bg-zinc-900 border border-blue-500/50 text-white shadow-lg shadow-blue-500/10"
+                  : "bg-zinc-950 text-zinc-400 hover:text-zinc-200 border border-white/[0.04] hover:border-white/[0.1]"
+              }`}
+            >
+              {item.icon}
+              <span>{item.title}</span>
+            </button>
+          ))}
+        </div>
+
+        {/* Active Simulation */}
+        <div>{studies[activeTab].component}</div>
+      </div>
+    </section>
+  );
+}
+
