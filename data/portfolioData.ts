@@ -86,7 +86,7 @@ export const PORTFOLIO_DATA = {
     education: {
       degree: "B.Sc. in Computer Science & Engineering",
       institution: "Rajshahi University of Engineering & Technology (RUET)",
-      year: "2016 – 2021",
+      year: "Passing Year: 2021",
       location: "Rajshahi, Bangladesh",
     },
   },
@@ -203,8 +203,8 @@ export const PORTFOLIO_DATA = {
       ],
     },
     {
-      period: "2016 – 2021",
-      year: "2016",
+      period: "Passing Year: 2021",
+      year: "2021",
       role: "B.Sc. in Computer Science & Engineering",
       company: "Rajshahi University of Engineering & Technology (RUET)",
       location: "Rajshahi, Bangladesh",
