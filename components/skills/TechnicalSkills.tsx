@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { PORTFOLIO_DATA, SkillCategory } from "@/data/portfolioData";
-import { Cpu, Server, Database, Code2 } from "lucide-react";
+import { Cpu, Server, Database, Code2, Brain } from "lucide-react";
 
 export default function TechnicalSkills() {
   const [selectedCategory, setSelectedCategory] = useState<number>(0);
@@ -11,6 +11,7 @@ export default function TechnicalSkills() {
     if (category.includes("Backend")) return <Server className="w-4 h-4 text-blue-400" />;
     if (category.includes("Database")) return <Database className="w-4 h-4 text-purple-400" />;
     if (category.includes("Frontend")) return <Code2 className="w-4 h-4 text-cyan-400" />;
+    if (category.includes("Problem") || category.includes("CS")) return <Brain className="w-4 h-4 text-amber-400" />;
     return <Cpu className="w-4 h-4 text-emerald-400" />;
   };
 
@@ -32,7 +33,7 @@ export default function TechnicalSkills() {
         </div>
 
         {/* Category Navigation Pills */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-8">
           {PORTFOLIO_DATA.skillCategories.map((cat: SkillCategory, idx: number) => {
             const isSelected = selectedCategory === idx;
             return (

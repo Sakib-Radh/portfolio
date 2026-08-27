@@ -99,7 +99,7 @@ export default function Hero() {
             {/* Key Tech Stack Chips */}
             <div className="flex items-center gap-2 pt-2 text-xs font-mono text-zinc-400 flex-wrap">
               <span className="text-zinc-400">STACK:</span>
-              {["Laravel 12", "PostgreSQL", "React 19", "Next.js", "Redis", "Docker", "Vue.js"].map((tech) => (
+              {["Laravel 12", "Vue.js", "React 19", "Next.js", "PostgreSQL", "Redis", "Docker", "Problem Solving"].map((tech) => (
                 <span
                   key={tech}
                   className="px-2 py-0.5 rounded bg-zinc-900/80 border border-white/[0.06] text-zinc-300"

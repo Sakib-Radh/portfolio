@@ -7,14 +7,17 @@ import Footer from "@/components/layout/Footer";
 export const metadata: Metadata = {
   title: "Sadman Sakib Radh | Full-Stack Software Engineer & ERP Architect",
   description:
-    "Production portfolio of Sadman Sakib Radh. Specializing in enterprise ERP architectures, 40s to 1s ledger query optimizations, concurrency-safe payment workflows, and full-stack systems with Laravel, Next.js, React, and PostgreSQL.",
+    "Production portfolio of Sadman Sakib Radh. Specializing in enterprise ERP architectures, 40s to 1s ledger query optimizations, concurrency-safe payment workflows, and resilient full-stack systems with Laravel, Vue.js, React, Next.js, and PostgreSQL — backed by strong algorithmic problem solving.",
   keywords: [
     "Sadman Sakib Radh",
     "Full-Stack Software Engineer",
     "Laravel Developer",
-    "PostgreSQL Optimization",
+    "Vue.js",
     "React",
     "Next.js",
+    "PostgreSQL Optimization",
+    "Problem Solving",
+    "Algorithms & Data Structures",
     "Enterprise ERP",
     "RUET CSE",
     "System Architecture",

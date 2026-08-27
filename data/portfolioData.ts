@@ -74,7 +74,7 @@ export const PORTFOLIO_DATA = {
     role: "Full-Stack Software Engineer",
     tagline: "I BUILD SYSTEMS THAT DON'T FALL APART.",
     subheadline:
-      "Specializing in enterprise ERP engineering, high-throughput financial ledgers, idempotent payment systems, and resilient cloud architectures with Laravel, Next.js, React, and PostgreSQL.",
+      "Specializing in enterprise ERP engineering, high-throughput financial ledgers, idempotent payment systems, and resilient cloud architectures with Laravel, Vue.js, Next.js, React, and PostgreSQL — backed by strong problem-solving skills, algorithmic efficiency, and full-stack execution.",
     location: "Dhaka, Bangladesh",
     email: "sakibradh@gmail.com",
     phone: "+880 1766 175701",
@@ -569,6 +569,16 @@ export const PORTFOLIO_DATA = {
         { name: "Linux (Ubuntu/Debian)", level: "Advanced", context: "Server administration, systemd, shell scripting, cron management", years: "5+ yrs" },
         { name: "Nginx", level: "Advanced", context: "Reverse proxy, SSL termination, rate limiting, gzip/brotli compression", years: "4+ yrs" },
         { name: "Git & GitHub CI/CD", level: "Expert", context: "Branching strategies, automated test pipelines, semantic releases", years: "5+ yrs" },
+      ],
+    },
+    {
+      category: "Problem Solving & CS Foundations",
+      description: "Algorithmic thinking, advanced data structures, complexity analysis, and mathematical problem solving.",
+      skills: [
+        { name: "Data Structures & Algorithms", level: "Expert", context: "Graph theory, dynamic programming, trees, amortized complexity", years: "5+ yrs" },
+        { name: "Competitive Programming", level: "Advanced", context: "Contest problem solving on Codeforces, LeetCode, and HackerRank", years: "4+ yrs" },
+        { name: "System Optimization & Profiling", level: "Expert", context: "Execution plans, memory-leak mitigation, CPU bottleneck resolution", years: "5+ yrs" },
+        { name: "Design Patterns & Clean Code", level: "Expert", context: "SOLID principles, domain-driven design, transactional state machines", years: "5+ yrs" },
       ],
     },
   ] as SkillCategory[],
