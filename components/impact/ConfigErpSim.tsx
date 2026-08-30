@@ -77,31 +77,31 @@ export default function ConfigErpSim() {
   const current = verticalConfigs[activeVertical];
 
   return (
-    <div className="p-6 sm:p-8 rounded-2xl bg-zinc-950/90 border border-white/[0.1] shadow-2xl backdrop-blur-xl">
+    <div className="p-6 sm:p-8 rounded-2xl bg-white dark:bg-zinc-950/90 border border-slate-200 dark:border-white/[0.1] shadow-lg dark:shadow-2xl backdrop-blur-xl">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
         <div>
-          <div className="flex items-center gap-2 text-[11px] font-mono text-purple-400 uppercase tracking-wider mb-1">
+          <div className="flex items-center gap-2 text-[11px] font-mono text-purple-600 dark:text-purple-400 uppercase tracking-wider mb-1">
             <LayoutGrid className="w-3.5 h-3.5" />
             <span>CASE STUDY 03 // METADATA-DRIVEN ENTERPRISE ARCHITECTURE</span>
           </div>
-          <h3 className="text-xl sm:text-2xl font-bold text-white">
+          <h3 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
             Config-Driven ERP: 16 Card Types in Single Codebase
           </h3>
-          <p className="text-xs text-zinc-400 mt-1">
+          <p className="text-xs text-slate-600 dark:text-zinc-400 mt-1">
             New client onboarding takes 5 minutes via database configuration with zero frontend deployments.
           </p>
         </div>
 
         {/* Vertical Switcher */}
-        <div className="flex items-center bg-zinc-900 p-1 rounded-xl border border-white/[0.08] gap-1">
+        <div className="flex items-center bg-slate-50 dark:bg-zinc-900 p-1 rounded-xl border border-slate-200 dark:border-white/[0.08] gap-1">
           {(["hospital", "wholesale", "manufacturing"] as VerticalType[]).map((type) => (
             <button
               key={type}
               onClick={() => setActiveVertical(type)}
               className={`px-3 py-1.5 rounded-lg text-xs font-mono capitalize transition-all ${
                 activeVertical === type
-                  ? "bg-blue-600/30 text-blue-300 border border-blue-500/40 shadow-sm"
-                  : "text-zinc-400 hover:text-zinc-200"
+                  ? "bg-blue-100 dark:bg-blue-600/30 text-blue-800 dark:text-blue-300 border border-blue-300 dark:border-blue-500/40 shadow-sm"
+                  : "text-slate-500 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200"
               }`}
             >
               {type}
@@ -110,8 +110,8 @@ export default function ConfigErpSim() {
         </div>
       </div>
 
-      {/* Rendered Live Cards Mockup */}
-      <div className="space-y-4">
+      {/* Rendered Live Cards Mockup (Dashboard UI Dark Mode styling in both for developer impact) */}
+      <div className="space-y-4 p-5 rounded-xl bg-slate-900 dark:bg-zinc-950 shadow-inner">
         <div className="flex items-center justify-between text-xs font-mono text-zinc-400">
           <span className="flex items-center gap-2">
             {current.icon}
@@ -139,7 +139,7 @@ export default function ConfigErpSim() {
         </div>
 
         {/* Database JSON Config Snippet */}
-        <div className="p-3.5 rounded-xl bg-black/60 border border-white/[0.04] text-[11px] font-mono text-zinc-400">
+        <div className="p-3.5 rounded-xl bg-black/60 border border-white/[0.04] text-[11px] font-mono text-zinc-400 shadow-inner">
           <div className="text-[10px] text-purple-400 font-semibold mb-1">
             {"// POSTGRESQL TENANT METADATA SCHEMA (NO CODE RE-DEPLOYMENT REQUIRED)"}
           </div>
@@ -151,4 +151,3 @@ export default function ConfigErpSim() {
     </div>
   );
 }
-

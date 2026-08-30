@@ -3,6 +3,7 @@ import "./globals.css";
 import BackgroundGrid from "@/components/layout/BackgroundGrid";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
 
 export const metadata: Metadata = {
   title: "Sadman Sakib Radh | Full-Stack Software Engineer & ERP Architect",
@@ -44,12 +45,35 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="h-full antialiased scroll-smooth">
-      <body className="min-h-full flex flex-col bg-[#05060a] text-[#f3f4f6] font-sans selection:bg-blue-600/30 selection:text-white">
-        <BackgroundGrid />
-        <Navbar />
-        <main className="flex-1 z-10 relative">{children}</main>
-        <Footer />
+    <html lang="en" className="h-full antialiased scroll-smooth" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              try {
+                const savedTheme = localStorage.getItem('portfolio-theme');
+                if (savedTheme === 'light') {
+                  document.documentElement.classList.add('light');
+                  document.documentElement.classList.remove('dark');
+                } else if (savedTheme === 'dark') {
+                  document.documentElement.classList.add('dark');
+                  document.documentElement.classList.remove('light');
+                } else {
+                  document.documentElement.classList.add('light');
+                    document.documentElement.classList.remove('dark');
+                }
+              } catch (_) {}
+            `,
+          }}
+        />
+      </head>
+      <body className="min-h-full flex flex-col font-sans">
+        <ThemeProvider>
+          <BackgroundGrid />
+          <Navbar />
+          <main className="flex-1 z-10 relative">{children}</main>
+          <Footer />
+        </ThemeProvider>
       </body>
     </html>
   );

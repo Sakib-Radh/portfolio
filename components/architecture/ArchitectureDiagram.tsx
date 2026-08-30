@@ -46,25 +46,25 @@ export default function ArchitectureDiagram() {
   };
 
   return (
-    <section id="architecture" className="relative py-24 bg-[#070912] border-t border-white/[0.08]">
+    <section id="architecture" className="relative py-24 bg-white dark:bg-[#070912] border-t border-slate-200 dark:border-white/[0.08]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="flex flex-col mb-12">
-          <div className="flex items-center gap-2 text-xs font-mono text-blue-400 tracking-wider uppercase mb-1">
-            <span className="w-1.5 h-1.5 rounded-full bg-blue-400" />
+          <div className="flex items-center gap-2 text-xs font-mono text-blue-700 dark:text-blue-400 tracking-wider uppercase mb-1">
+            <span className="w-1.5 h-1.5 rounded-full bg-blue-600 dark:bg-blue-400" />
             <span>ENTERPRISE TOPOLOGY</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Production System Architecture
           </h2>
-          <p className="text-sm text-zinc-400 max-w-2xl mt-2">
+          <p className="text-sm text-slate-600 dark:text-zinc-400 max-w-2xl mt-2">
             Click any component in the topology to inspect its internal resilience guarantees, throughput benchmarks, and design rationale.
           </p>
         </div>
 
         {/* Topology Grid & Inspection Panel */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          {/* Topology Nodes Grid */}
+          {/* Topology Nodes Grid (Dark Dashboard Style) */}
           <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
             {PORTFOLIO_DATA.architectureNodes.map((node: ArchitectureNode) => {
               const isSelected = selectedNodeId === node.id;
@@ -103,7 +103,7 @@ export default function ArchitectureDiagram() {
             })}
           </div>
 
-          {/* Detailed Inspector Panel */}
+          {/* Detailed Inspector Panel (Dark Dashboard Style) */}
           <div className="lg:col-span-5 p-6 rounded-2xl bg-zinc-950 border border-white/[0.1] shadow-2xl backdrop-blur-xl sticky top-28">
             <div className="flex items-center justify-between pb-4 border-b border-white/[0.08]">
               <div className="flex items-center gap-2.5">
@@ -176,4 +176,3 @@ export default function ArchitectureDiagram() {
     </section>
   );
 }
-

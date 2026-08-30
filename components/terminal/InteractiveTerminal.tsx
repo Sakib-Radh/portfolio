@@ -32,7 +32,7 @@ export default function InteractiveTerminal() {
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    terminalEndRef.current?.scrollIntoView({ behavior: "smooth" });
+    // Use a parent container ref instead of scrollIntoView to avoid page jumps\n    const container = terminalEndRef.current?.parentElement;\n    if (container) {\n      container.scrollTop = container.scrollHeight;\n    }
   }, [lines]);
 
   const handleCommand = (cmdStr: string) => {
@@ -222,6 +222,26 @@ export default function InteractiveTerminal() {
 
     setLines(newLines);
     setInput("");
+
+    // Redirect to section if applicable
+    setTimeout(() => {
+      let targetId = null;
+      if (trimmed === 'skills') targetId = 'skills';
+      else if (trimmed === 'projects') targetId = 'projects';
+      else if (trimmed === 'contact') targetId = 'contact';
+      else if (trimmed === 'whoami') targetId = 'about';
+      else if (trimmed === 'experience') targetId = 'journey';
+      else if (trimmed === 'stats') targetId = 'metrics';
+      else if (trimmed === 'benchmark') targetId = 'impact';
+      
+      if (targetId) {
+        const el = document.getElementById(targetId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    }, 500); // slight delay so they can see output first
+
   };
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
@@ -247,18 +267,18 @@ export default function InteractiveTerminal() {
   };
 
   return (
-    <section id="terminal" className="relative py-24 bg-[#05060a]">
+    <section id="terminal" className="relative py-24 bg-slate-50 dark:bg-[#05060a]">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col mb-8 text-center items-center">
-          <div className="flex items-center gap-2 text-xs font-mono text-cyan-400 tracking-wider uppercase mb-1">
+          <div className="flex items-center gap-2 text-xs font-mono text-cyan-700 dark:text-cyan-400 tracking-wider uppercase mb-1">
             <TerminalIcon className="w-4 h-4" />
             <span>INTERACTIVE SHELL INTERFACE</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Terminal Access
           </h2>
-          <p className="text-xs sm:text-sm text-zinc-400 max-w-lg mt-2">
+          <p className="text-xs sm:text-sm text-slate-600 dark:text-zinc-400 max-w-lg mt-2">
             Direct CLI emulation with system telemetry, career records, and live performance metrics.
           </p>
 

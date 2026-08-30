@@ -1,6 +1,21 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-raised: #f1f5f9;
+  --foreground: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --accent-cyan: #0891b2;
+  --accent-emerald: #059669;
+  --border-dim: rgba(0, 0, 0, 0.08);
+  --border-bright: rgba(37, 99, 235, 0.35);
+}
+
+.dark {
   --background: #080c16;
   --surface: #0f172a;
   --surface-raised: #1e293b;
@@ -22,7 +37,14 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+html.dark {
   color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
 }
 
 body {
@@ -35,42 +57,59 @@ body {
 
 ::selection {
   background: rgba(59, 130, 246, 0.35);
-  color: #ffffff;
+  color: var(--foreground);
 }
 
 /* Custom Telemetry & Glass Utilities */
 .glass-panel {
-  background: rgba(15, 23, 42, 0.85);
+  background: var(--surface);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-dim);
 }
+.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.85);
+}
 
 .glass-panel-interactive {
-  background: rgba(15, 23, 42, 0.85);
+  background: var(--surface);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-dim);
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
+.dark .glass-panel-interactive {
+  background: rgba(15, 23, 42, 0.85);
+}
 
 .glass-panel-interactive:hover {
   border-color: var(--border-bright);
-  background: rgba(30, 41, 59, 0.95);
+  background: var(--surface-raised);
   box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.25);
+}
+.dark .glass-panel-interactive:hover {
+  background: rgba(30, 41, 59, 0.95);
 }
 
 /* Scanline / Grid effect */
 .bg-circuit-pattern {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 1px);
   background-size: 32px 32px;
+}
+.dark .bg-circuit-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
 }
 
 .bg-circuit-grid {
   background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+.dark .bg-circuit-grid {
+  background-image: 
     linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 40px 40px;
 }
 
 /* Custom Scrollbar */
@@ -80,12 +119,18 @@ body {
 }
 
 ::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+.dark ::-webkit-scrollbar-track {
   background: #05060a;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(0, 0, 0, 0.15);
   border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
 }
 
 ::-webkit-scrollbar-thumb:hover {
